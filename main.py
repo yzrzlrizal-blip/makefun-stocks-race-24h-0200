@@ -9,7 +9,7 @@ each side). So the bot only trades when both the 60-bar and the 120-bar
 momentum agree the trend is up by at least 20 bps, enters at a quarter of
 equity, scales in toward half of equity while the trend strengthens, banks
 half the position once it is up 100 bps over its blended cost, and exits
-everything when momentum turns down or the price gives back 100 bps from
+everything when momentum turns down or the price gives back 120 bps from
 its peak since entry. Long only, no leverage, no shorts.
 
 Everything is integer math on the raw integer prices the harness sends, so
