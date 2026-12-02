@@ -27,11 +27,11 @@ import makefun_bars
 BPS = 10_000
 
 # Strategy knobs, tuned on the kit's dev window (see README).
-ENTRY_BPS = 20          # 60-bar and 120-bar momentum must both clear this to enter
+ENTRY_BPS = 25          # 60-bar and 120-bar momentum must both clear this to enter
 ADD_BPS = 60            # momentum at which a holding position is scaled in
 EXIT_MOM_BPS = -80      # momentum at or below this exits the whole position
 TRAIL_BPS = 100         # give-back from the peak close since entry that exits
-TAKE_BPS = 100          # gain over blended cost at which half the position is banked
+TAKE_BPS = 80           # gain over blended cost at which half the position is banked
 TARGET_WEIGHT_BPS = 2500  # first entry takes this share of equity
 MAX_WEIGHT_BPS = 5000     # no position ever grows past this share of equity
 HISTORY_BARS = 121      # closes kept per symbol (120-bar momentum needs 121)
